@@ -1,0 +1,340 @@
+{:lang :qu,
+ :book :hebrews,
+ :chapter 3,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.10",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "cc403ec0e48806f2a1badcd65a31e3b88c4a41bb63869ccbcd842aebecac3609"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z",
+  19 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Ὅθεν," "chayrayku"]
+   ["ἀδελφοὶ" "wayqeykuna"]
+   ["ἅγιοι," "willka"]
+   ["κλήσεως" "qayllikuypa"]
+   ["ἐπουρανίου" "hanaq pachamanta"]
+   ["μέτοχοι," "ruray masikuna"]
+   ["κατανοήσατε" "qhawariychis"]
+   ["τὸν" "[art.]"]
+   ["ἀπόστολον" "apostolta"]
+   ["καὶ" "hinallataq"]
+   ["ἀρχιερέα" "hatun sacerdoteta"]
+   ["τῆς" "[art.]"]
+   ["ὁμολογίας" "willakusqanchikpa"]
+   ["ἡμῶν" "ñuqanchikpa"]
+   ["Ἰησοῦν," "Jesusta"]],
+  2
+  [["πιστὸν" "iñiqta"]
+   ["ὄντα" "kashqanta"]
+   ["τῷ" "[art.]"]
+   ["ποιήσαντι" "ruraqta"]
+   ["αὐτὸν" "payta"]
+   ["ὡς" "hina"]
+   ["καὶ" "hinallataq"]
+   ["Μωϋσῆς" "Moshe"]
+   ["ἐν" "ukhupi"]
+   ["ὅλῳ" "hunt'a"]
+   ["τῷ" "[art.]"]
+   ["οἴκῳ" "wasipi"]
+   ["αὐτοῦ." "paypa"]],
+  3
+  [["πλείονος" "aswan hatunpa"]
+   ["γὰρ" "imaraykuchus"]
+   ["οὗτος" "kay"]
+   ["δόξης" "gloriapa"]
+   ["παρὰ" "patanpi"]
+   ["Μωϋσῆν" "Mosheta"]
+   ["ἠξίωται" "chaniyuq kachkan"]
+   ["καθ'" "hinama"]
+   ["ὅσον" "hayk'a"]
+   ["πλείονα" "aswan"]
+   ["τιμὴν" "chaninta"]
+   ["ἔχει" "charin"]
+   ["τοῦ" "[art.]"]
+   ["οἴκου" "wasipa"]
+   ["ὁ" "[art.]"]
+   ["κατασκευάσας" "allicharqan"]
+   ["αὐτόν." "payta"]],
+  4
+  [["πᾶς" "llapa"]
+   ["γὰρ" "imaraykuchus"]
+   ["οἶκος" "wasi"]
+   ["κατασκευάζεται" "allichakun"]
+   ["ὑπό" "ukhun"]
+   ["τινος," "pipas"]
+   ["ὁ" "[art.]"]
+   ["δὲ" "ichaqa"]
+   ["πάντα" "tukuyta"]
+   ["κατασκευάσας" "allicharqan"]
+   ["θεός." "Elohim"]],
+  5
+  [["καὶ" "hinataq"]
+   ["Μωϋσῆς" "Moshe"]
+   ["μὲν" "ñawpaqta"]
+   ["πιστὸς" "iñiq"]
+   ["ἐν" "ukhupi"]
+   ["ὅλῳ" "hunt'a"]
+   ["τῷ" "[art.]"]
+   ["οἴκῳ" "wasipi"]
+   ["αὐτοῦ" "paypa"]
+   ["ὡς" "hina"]
+   ["θεράπων" "yanapaq"]
+   ["εἰς" "chaypaq"]
+   ["μαρτύριον" "willasqata"]
+   ["τῶν" "[art.]"]
+   ["λαληθησομένων," "willakunapaq kaqkunapa"]],
+  6
+  [["Χριστὸς" "Cristo"]
+   ["δὲ" "ichaqa"]
+   ["ὡς" "hina"]
+   ["υἱὸς" "churiy"]
+   ["ἐπὶ" "patanpi"]
+   ["τὸν" "[art.]"]
+   ["οἶκον" "wasinta"]
+   ["αὐτοῦ," "paypa"]
+   ["οὗ" "chay"]
+   ["οἶκός" "wasi"]
+   ["ἐσμεν" "kanchik"]
+   ["ἡμεῖς," "ñuqanchik"]
+   ["ἐάν" "sichus"]
+   ["τὴν" "[art.]"]
+   ["παρρησίαν" "qhasa siminchikta"]
+   ["καὶ" "hinallataq"]
+   ["τὸ" "[art.]"]
+   ["καύχημα" "k'acha willakuyninchikta"]
+   ["τῆς" "[art.]"]
+   ["ἐλπίδος" "suyakusqanchikpa"]
+   ["μέχρι" "kama"]
+   ["τέλους" "p'uchukay"]
+   ["βεβαίαν" "sayaqta"]
+   ["κατάσχωμεν." "waqaychasunchik"]],
+  7
+  [["Διό," "chayrayku"]
+   ["καθὼς" "imayna"]
+   ["λέγει" "nin"]
+   ["τὸ" "[art.]"]
+   ["πνεῦμα" "Espiritu"]
+   ["τὸ" "[art.]"]
+   ["ἅγιον," "willka"]
+   ["σήμερον" "kunan p'unchaw"]
+   ["ἐὰν" "sichus"]
+   ["τῆς" "[art.]"]
+   ["φωνῆς" "rimasqanpa"]
+   ["αὐτοῦ" "paypa"]
+   ["ἀκούσητε," "uyariychis"]],
+  8
+  [["μὴ" "ama"]
+   ["σκληρύνητε" "sinch'iykachichis"]
+   ["τὰς" "[art.]"]
+   ["καρδίας" "sunqukunata"]
+   ["ὑμῶν" "qamkunap"]
+   ["ὡς" "hina"]
+   ["ἐν" "ukhupi"]
+   ["τῷ" "[art.]"]
+   ["παραπικρασμῷ," "phinaypi"]
+   ["κατὰ" "pacha"]
+   ["τὴν" "[art.]"]
+   ["ἡμέραν" "p'unchawta"]
+   ["τοῦ" "[art.]"]
+   ["πειρασμοῦ" "muchuypi"]
+   ["ἐν" "ukhupi"]
+   ["τῇ" "[art.]"]
+   ["ἐρήμῳ," "ch'usaq hallp'api"]],
+  9
+  [["οὗ" "chaypi"]
+   ["ἐπείρασαν" "muchurqanku"]
+   ["οἱ" "[art.]"]
+   ["πατέρες" "taytakuna"]
+   ["ὑμῶν" "qamkunap"]
+   ["ἐν" "ukhupi"]
+   ["δοκιμασίᾳ" "chaninchaypi"]
+   ["καὶ" "hinallataq"]
+   ["εἶδον" "rikurqanku"]
+   ["τὰ" "[art.]"]
+   ["ἔργα" "rurasqakunata"]
+   ["μου" "ñuqap"]
+   ["τεσσεράκοντα" "tawa chunka"]
+   ["ἔτη·" "watakuna"]],
+  10
+  [["διὸ" "chayrayku"]
+   ["προσώχθισα" "phiñarikuni"]
+   ["τῇ" "[art.]"]
+   ["γενεᾷ" "sukta-watakunapi kaqkuna"]
+   ["ταύτῃ" "kay"]
+   ["καὶ" "hinallataq"]
+   ["εἶπον," "ninim"]
+   ["ἀεὶ" "wiñaypa"]
+   ["πλανῶνται" "pantanku"]
+   ["τῇ" "[art.]"]
+   ["καρδίᾳ·" "sonqo"]
+   ["αὐτοὶ" "paykunaqa"]
+   ["δὲ" "ichapas"]
+   ["οὐκ" "mana"]
+   ["ἔγνωσαν" "riqsirqankuchu"]
+   ["τὰς" "[art.]"]
+   ["ὁδούς" "ñankunata"]
+   ["μου," "ñuqpata"]],
+  11
+  [["ὡς" "hina"]
+   ["ὤμοσα" "huñirqanim"]
+   ["ἐν" "-wan"]
+   ["τῇ" "[art.]"]
+   ["ὀργῇ" "phiñakuypi"]
+   ["μου," "ñuqpapi"]
+   ["εἰ" "si"]
+   ["εἰσελεύσονται" "haykunku"]
+   ["εἰς" "-man"]
+   ["τὴν" "[art.]"]
+   ["κατάπαυσίν" "samaywasiman"]
+   ["μου." "ñuqpaman"]],
+  12
+  [["βλέπετε," "Qhawasqaykichik"]
+   ["ἀδελφοί," "wawqeykuna"]
+   ["μήποτε" "ama kanmanchu"]
+   ["ἔσται" "kanqa"]
+   ["ἔν" "-pi"]
+   ["τινι" "pi"]
+   ["ὑμῶν" "qamkunap"]
+   ["καρδία" "sonqo"]
+   ["πονηρὰ" "millay"]
+   ["ἀπιστίας" "iñiymana k'uskiy"]
+   ["ἐν" "-pi"]
+   ["τῷ" "[art.]"]
+   ["ἀποστῆναι" "carqonankupaq"]
+   ["ἀπὸ" "-manta"]
+   ["θεοῦ" "Diosmanta"]
+   ["ζῶντος," "kawsaq"]],
+  13
+  [["ἀλλὰ" "aswanpas"]
+   ["παρακαλεῖτε" "maakapakuychik"]
+   ["ἑαυτοὺς" "kikinchikta"]
+   ["καθ'" "sapa"]
+   ["ἑκάστην" "p'unchaw"]
+   ["ἡμέραν," "p'unchawta"]
+   ["ἄχρις" "kama"]
+   ["οὗ" "chay"]
+   ["τὸ" "[art.]"]
+   ["σήμερον" "kunan p'unchaw"]
+   ["καλεῖται," "sutichasqa"]
+   ["ἵνα" "sichus"]
+   ["μὴ" "ama"]
+   ["σκληρυνθῇ" "sinchichakunman"]
+   ["τις" "pi"]
+   ["ἐξ" "-manta"]
+   ["ὑμῶν" "qamkunamanta"]
+   ["ἀπάτῃ" "llullaywan"]
+   ["τῆς" "[art.]"]
+   ["ἁμαρτίας·" "huchap"]],
+  14
+  [["μέτοχοι" "yuqra kakuqkuna"]
+   ["γὰρ" "imataq"]
+   ["τοῦ" "[art.]"]
+   ["Χριστοῦ" "Kristup"]
+   ["γεγόναμεν," "tukuyniyku"]
+   ["ἐάνπερ" "si"]
+   ["τὴν" "[art.]"]
+   ["ἀρχὴν" "qallarita"]
+   ["τῆς" "[art.]"]
+   ["ὑποστάσεως" "chaniyuq kasqanta"]
+   ["μέχρι" "kama"]
+   ["τέλους" "puchukayninman"]
+   ["βεβαίαν" "chiqap"]
+   ["κατάσχωμεν," "waqaychasqayku"]],
+  15
+  [["ἐν" "-pi"]
+   ["τῷ" "[art.]"]
+   ["λέγεσθαι," "nisqapi"]
+   ["σήμερον" "kunan p'unchaw"]
+   ["ἐὰν" "sichus"]
+   ["τῆς" "[art.]"]
+   ["φωνῆς" "ñawpaqeninpa"]
+   ["αὐτοῦ" "paypa"]
+   ["ἀκούσητε," "uyarichkaykichik"]
+   ["μὴ" "ama"]
+   ["σκληρύνητε" "sinchichaykichikchu"]
+   ["τὰς" "[art.]"]
+   ["καρδίας" "sonqoykichikta"]
+   ["ὑμῶν" "qamkunap"]
+   ["ὡς" "hina"]
+   ["ἐν" "-pi"]
+   ["τῷ" "[art.]"]
+   ["παραπικρασμῷ." "phiñachikusqapi"]],
+  16
+  [["τίνες" "Pikunataq"]
+   ["γὰρ" "imataq"]
+   ["ἀκούσαντες" "uyarispa"]
+   ["παρεπίκραναν;" "phiñachirqanku"]
+   ["ἀλλ'" "ichapas"]
+   ["οὐ" "mana"]
+   ["πάντες" "llapanku"]
+   ["οἱ" "[art.]"]
+   ["ἐξελθόντες" "lluqsiruspa"]
+   ["ἐξ" "-manta"]
+   ["Αἰγύπτου" "Mitsrayimmanta"]
+   ["διὰ" "-wan"]
+   ["Μωϋσέως;" "Moshewan"]],
+  17
+  [["τίσιν" "Pikunanraq"]
+   ["δὲ" "taq"]
+   ["προσώχθισεν" "phiñarikurqan"]
+   ["τεσσεράκοντα" "tawa chunka"]
+   ["ἔτη;" "wata"]
+   ["οὐχὶ" "manachu"]
+   ["τοῖς" "[art.]"]
+   ["ἁμαρτήσασιν," "huchalikuqkunaman"]
+   ["ὧν" "paykunapa"]
+   ["τὰ" "[art.]"]
+   ["κῶλα" "kurku kurkukuna"]
+   ["ἔπεσεν" "urmaturqa"]
+   ["ἐν" "-pi"]
+   ["τῇ" "[art.]"]
+   ["ἐρήμῳ;" "ch'usaq pampapi"]],
+  18
+  [["τίσιν" "Pikunanraq"]
+   ["δὲ" "taq"]
+   ["ὤμοσεν" "huñirqan"]
+   ["μὴ" "ama"]
+   ["εἰσελεύσεσθαι" "haykunkuchu"]
+   ["εἰς" "-man"]
+   ["τὴν" "[art.]"]
+   ["κατάπαυσιν" "samaywasinman"]
+   ["αὐτοῦ" "paypa"]
+   ["εἰ" "si"]
+   ["μὴ" "mana"]
+   ["τοῖς" "[art.]"]
+   ["ἀπειθήσασιν;" "manañakukuqkunaman"]],
+  19
+  [["καὶ" "hinallataq"]
+   ["βλέπομεν" "rikuyniyku"]
+   ["ὅτι" "chayta"]
+   ["οὐκ" "mana"]
+   ["ἠδυνήθησαν" "atsirqankuchu"]
+   ["εἰσελθεῖν" "haykunankupaq"]
+   ["δι'" "-rayku"]
+   ["ἀπιστίαν." "mana iñiyrayku"]]}}

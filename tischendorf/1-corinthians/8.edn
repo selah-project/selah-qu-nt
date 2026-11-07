@@ -1,0 +1,266 @@
+{:lang :qu,
+ :book :1-corinthians,
+ :chapter 8,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.10",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Περὶ" "munasqanmanta"]
+   ["δὲ" "ichaqa"]
+   ["τῶν" "[art.]"]
+   ["εἰδωλοθύτων," "wak'a-ofrendakunamanta"]
+   ["οἴδαμεν" "yachanchik"]
+   ["ὅτι" "chayta"]
+   ["πάντες" "llapanchik"]
+   ["γνῶσιν" "yachayta"]
+   ["ἔχομεν." "charinchik"]
+   ["ἡ" "[art.]"]
+   ["γνῶσις" "yachay"]
+   ["φυσιοῖ," "swallichan"]
+   ["ἡ" "[art.]"]
+   ["δὲ" "ichataq"]
+   ["ἀγάπη" "khuyakuy"]
+   ["οἰκοδομεῖ." "wasichan"]],
+  2
+  [["εἴ" "sichus"]
+   ["τις" "pipas"]
+   ["δοκεῖ" "yuyan"]
+   ["ἐγνωκέναι" "yachasqanta"]
+   ["τι," "imapas"]
+   ["οὔπω" "manaraqchu"]
+   ["ἔγνω" "yachan"]
+   ["καθὼς" "imahina"]
+   ["δεῖ" "tiyan"]
+   ["γνῶναι·" "yachanampaq"]],
+  3
+  [["εἰ" "sichus"]
+   ["δέ" "ichataq"]
+   ["τις" "pipas"]
+   ["ἀγαπᾷ" "munan"]
+   ["τὸν" "[art.]"]
+   ["θεόν," "Diosta"]
+   ["οὗτος" "chayqa pay"]
+   ["ἔγνωσται" "riqsisqa"]
+   ["ὑπ'" "paypa"]
+   ["αὐτοῦ." "pa"]],
+  4
+  [["περὶ" "munasqanmanta"]
+   ["τῆς" "[art.]"]
+   ["βρώσεως" "mikhuy"]
+   ["οὖν" "chayrayku"]
+   ["τῶν" "[art.]"]
+   ["εἰδωλοθύτων" "wak'a-ofrendakunamanta"]
+   ["οἴδαμεν" "yachanchik"]
+   ["ὅτι" "chayta"]
+   ["οὐδὲν" "mana imapas"]
+   ["εἴδωλον" "wak'a"]
+   ["ἐν" "pi"]
+   ["κόσμῳ," "kay pachapi"]
+   ["καὶ" "hinaspa"]
+   ["ὅτι" "chayta"]
+   ["οὐδεὶς" "mana pipas"]
+   ["θεὸς" "dios"]
+   ["εἰ" "sichus"]
+   ["μὴ" "mana"]
+   ["εἷς." "huk"]],
+  5
+  [["καὶ" "hinaspa"]
+   ["γὰρ" "imaraykuchus"]
+   ["εἴπερ" "sichus chayqa"]
+   ["εἰσὶν" "kanku"]
+   ["λεγόμενοι" "sutichasqa"]
+   ["θεοὶ" "dioskuna"]
+   ["εἴτε" "ichapas"]
+   ["ἐν" "pi"]
+   ["οὐρανῷ" "hanaq pachapi"]
+   ["εἴτε" "ichapas"]
+   ["ἐπὶ" "patapi"]
+   ["γῆς," "hallp'apa"]
+   ["ὥσπερ" "imahinapas"]
+   ["εἰσὶν" "kanku"]
+   ["θεοὶ" "dioskuna"]
+   ["πολλοὶ" "achka"]
+   ["καὶ" "hinaspa"]
+   ["κύριοι" "apukuna"]
+   ["πολλοί," "achka"]],
+  6
+  [["ἀλλ'" "ichaqa"]
+   ["ἡμῖν" "ñuqanchikpaq"]
+   ["εἷς" "huk"]
+   ["θεὸς" "Dios"]
+   ["ὁ" "[art.]"]
+   ["πατήρ," "Tayta"]
+   ["ἐξ" "manta"]
+   ["οὗ" "mayqenmanta"]
+   ["τὰ" "[art.]"]
+   ["πάντα" "tukuy imakunata"]
+   ["καὶ" "hinaspa"]
+   ["ἡμεῖς" "ñuqanchik"]
+   ["εἰς" "man"]
+   ["αὐτόν," "payta"]
+   ["καὶ" "hinaspa"]
+   ["εἷς" "huk"]
+   ["κύριος" "Apu"]
+   ["Ἰησοῦς" "Jesus"]
+   ["Χριστός," "Kristu"]
+   ["δι'" "wan"]
+   ["οὗ" "mayqenwan"]
+   ["τὰ" "[art.]"]
+   ["πάντα" "tukuy imakunata"]
+   ["καὶ" "hinaspa"]
+   ["ἡμεῖς" "ñuqanchik"]
+   ["δι'" "wan"]
+   ["αὐτοῦ." "paypa"]],
+  7
+  [["ἀλλ'" "ichaqa"]
+   ["οὐκ" "mana"]
+   ["ἐν" "pi"]
+   ["πᾶσιν" "llapanpi"]
+   ["ἡ" "[art.]"]
+   ["γνῶσις·" "yachay"]
+   ["τινὲς" "wakin runakuna"]
+   ["δὲ" "ichataq"]
+   ["τῇ" "[art.]"]
+   ["συνηθείᾳ" "yachakusqanwan"]
+   ["ἕως" "kama"]
+   ["ἄρτι" "kunanraq"]
+   ["τοῦ" "[art.]"]
+   ["εἰδώλου" "wak'apa"]
+   ["ὡς" "hina"]
+   ["εἰδωλόθυτον" "wak'a-ofrendata"]
+   ["ἐσθίουσιν," "mikhunku"]
+   ["καὶ" "hinaspa"]
+   ["ἡ" "[art.]"]
+   ["συνείδησις" "sunqu yachay"]
+   ["αὐτῶν" "paykunap"]
+   ["ἀσθενὴς" "mana atiyniyuq"]
+   ["οὖσα" "kaptin"]
+   ["μολύνεται." "llanllachakun"]],
+  8
+  [["βρῶμα" "mikhuna"]
+   ["δὲ" "ichaqa"]
+   ["ἡμᾶς" "ñuqanchikta"]
+   ["οὐ" "mana"]
+   ["παραστήσει" "qawachichinqa"]
+   ["τῷ" "[art.]"]
+   ["θεῷ·" "Diosman"]
+   ["οὔτε" "manataq"]
+   ["ἐὰν" "sichus"]
+   ["φάγωμεν" "mikhunchik"]
+   ["περισσεύομεν," "achhakanchik"]
+   ["οὔτε" "manataq"]
+   ["ἐὰν" "sichus"]
+   ["μὴ" "mana"]
+   ["φάγωμεν" "mikhunchik"]
+   ["ὑστερούμεθα." "pisichakunchik"]],
+  9
+  [["βλέπετε" "qhawaychis"]
+   ["δὲ" "ichaqa"]
+   ["μήπως" "ama sichus"]
+   ["ἡ" "[art.]"]
+   ["ἐξουσία" "atiyniykichik"]
+   ["ὑμῶν" "ykichikpa"]
+   ["αὕτη" "kay"]
+   ["πρόσκομμα" "saruchakuy"]
+   ["γένηται" "tukunan"]
+   ["τοῖς" "[art.]"]
+   ["ἀσθενέσιν." "manguyuqkunaman"]],
+  10
+  [["ἐὰν" "sichus"]
+   ["γάρ" "imataq"]
+   ["τις" "pipas"]
+   ["ἴδῃ" "riqsinqa"]
+   ["σὲ" "qamta"]
+   ["τὸν" "[art.]"]
+   ["ἔχοντα" "yuq kasqata"]
+   ["γνῶσιν" "yachayniyuqta"]
+   ["ἐν" "pi"]
+   ["εἰδωλίῳ" "wak'a wasipi"]
+   ["κατακείμενον," "tiyachkaptayki"]
+   ["οὐχὶ" "manachus"]
+   ["ἡ" "[art.]"]
+   ["συνείδησις" "imaiñiynin"]
+   ["αὐτοῦ" "paypa"]
+   ["ἀσθενοῦς" "manguyuq"]
+   ["ὄντος" "kasqan"]
+   ["οἰκοδομηθήσεται" "sayarichikunqa"]
+   ["εἰς" "manan"]
+   ["τὸ" "[art.]"]
+   ["τὰ" "[art.]"]
+   ["εἰδωλόθυτα" "wak'aman churasqakunata"]
+   ["ἐσθίειν;" "mikhuyta"]],
+  11
+  [["ἀπόλλυται" "chinkachkanñam"]
+   ["γὰρ" "imataq"]
+   ["ὁ" "[art.]"]
+   ["ἀσθενῶν" "manguyuq kaq"]
+   ["ἐν" "pi"]
+   ["τῇ" "[art.]"]
+   ["σῇ" "qampa"]
+   ["γνώσει," "yachayniki"]
+   ["ὁ" "[art.]"]
+   ["ἀδελφὸς" "wawqi"]
+   ["δι'" "rayku"]
+   ["ὃν" "chayta"]
+   ["Χριστὸς" "Kristo"]
+   ["ἀπέθανεν." "wañurqan"]],
+  12
+  [["οὕτως" "chaynillataq"]
+   ["δὲ" "ichaqa"]
+   ["ἁμαρτάνοντες" "pchaykachaspa"]
+   ["εἰς" "manan"]
+   ["τοὺς" "[art.]"]
+   ["ἀδελφοὺς" "wawqikunata"]
+   ["καὶ" "hinallataq"]
+   ["τύπτοντες" "mak'aptiykichik"]
+   ["αὐτῶν" "paykunap"]
+   ["τὴν" "[art.]"]
+   ["συνείδησιν" "imaiñiyninta"]
+   ["ἀσθενοῦσαν" "manguyuq kaqta"]
+   ["εἰς" "Kristo"]
+   ["Χριστὸν" "manam"]
+   ["ἁμαρτάνετε." "pchaykachankichikchu"]],
+  13
+  [["διόπερ" "chayraykum"]
+   ["εἰ" "sichus"]
+   ["βρῶμα" "mikhuyna"]
+   ["σκανδαλίζει" "saruchan"]
+   ["τὸν" "[art.]"]
+   ["ἀδελφόν" "wawqita"]
+   ["μου," "ñuqap"]
+   ["οὐ" "mana"]
+   ["μὴ" "ama"]
+   ["φάγω" "mikhusaqchu"]
+   ["κρέα" "aynakunata"]
+   ["εἰς" "wiñay kama"]
+   ["τὸν" "[art.]"]
+   ["αἰῶνα," "pacha"]
+   ["ἵνα" "sichus"]
+   ["μὴ" "ama"]
+   ["τὸν" "[art.]"]
+   ["ἀδελφόν" "wawqita"]
+   ["μου" "ñuqap"]
+   ["σκανδαλίσω." "saruchaspa"]]}}
